@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.env
+best.pt
+uploads/
+static/detected_images/
+runs/
+results/
